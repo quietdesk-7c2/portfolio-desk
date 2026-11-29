@@ -1,20 +1,20 @@
 {
-  "generated": "2026-11-22T00:56:15+00:00",
+  "generated": "2026-11-29T02:03:18+00:00",
   "days_back": 90,
-  "days_scanned": 62,
-  "filings_seen": 64741,
-  "purchase_filings": 7369,
-  "clusters_found": 420,
+  "days_scanned": 61,
+  "filings_seen": 64033,
+  "purchase_filings": 7616,
+  "clusters_found": 432,
   "candidates": [
     {
       "ticker": "NONE",
-      "issuer": "HPS Net Lease Income REIT",
-      "cik": "0002107762",
+      "issuer": "Apollo Origination II (UL) Capital Trust",
+      "cik": "0002052153",
       "n_insiders": 68,
-      "total_spend": 1247872703.56,
-      "weighted_spend": 1391776050.8,
+      "total_spend": 1370026208.71,
+      "weighted_spend": 1507988900.68,
       "window_days": 90,
-      "latest_buy": "2026-11-16",
+      "latest_buy": "2026-11-23",
       "buys": [
         {
           "insider": "Waxman Alan",
@@ -173,23 +173,63 @@
           ]
         },
         {
-          "insider": "Host-Plus Pty Ltd as trustee for the HOSTPLUS Pooled Superannuation Trust",
+          "insider": "Apollo Principal Holdings B GP, LLC",
           "roles": [
             "10% owner"
           ],
-          "spend": 20790321.3,
+          "spend": 15000000.0,
           "dates": [
-            "2026-08-21"
+            "2026-11-20"
           ]
         },
         {
-          "insider": "Host-Plus Pty Ltd as trustee for the HOSTPLUS Pooled Superannuation Trust",
+          "insider": "Apollo Principal Holdings B GP, LLC",
           "roles": [
             "10% owner"
           ],
-          "spend": 20790321.3,
+          "spend": 15000000.0,
           "dates": [
-            "2026-08-21"
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Apollo Principal Holdings B GP, LLC",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 15000000.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Apollo Principal Holdings B GP, LLC",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 15000000.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Apollo Principal Holdings B GP, LLC",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 15000000.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Apollo Principal Holdings B GP, LLC",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 15000000.0,
+          "dates": [
+            "2026-11-20"
           ]
         },
         {
@@ -354,6 +394,186 @@
           "spend": 12330000.0,
           "dates": [
             "2026-10-14"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 10155928.33,
+          "dates": [
+            "2026-11-20"
           ]
         },
         {
@@ -531,156 +751,6 @@
           ]
         },
         {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 7126859.68,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
           "insider": "Querrey Kimberly K.",
           "roles": [
             "director"
@@ -721,16 +791,6 @@
           ]
         },
         {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 5016661.58,
-          "dates": [
-            "2026-09-23"
-          ]
-        },
-        {
           "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
           "roles": [
             "10% owner"
@@ -781,16 +841,6 @@
           ]
         },
         {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 5016661.58,
-          "dates": [
-            "2026-09-23"
-          ]
-        },
-        {
           "insider": "Blackstone Holdings IV L.P.",
           "roles": [
             "10% owner"
@@ -821,7 +871,7 @@
           ]
         },
         {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "insider": "Blackstone Holdings IV L.P.",
           "roles": [
             "10% owner"
           ],
@@ -862,6 +912,26 @@
         },
         {
           "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 5016661.58,
+          "dates": [
+            "2026-09-23"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 5016661.58,
+          "dates": [
+            "2026-09-23"
+          ]
+        },
+        {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
           "roles": [
             "10% owner"
           ],
@@ -1007,6 +1077,46 @@
           ]
         },
         {
+          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 2726226.56,
+          "dates": [
+            "2026-10-21"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 2726226.56,
+          "dates": [
+            "2026-10-21"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 2726226.56,
+          "dates": [
+            "2026-10-21"
+          ]
+        },
+        {
+          "insider": "Blackstone Holdings IV L.P.",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 2726226.56,
+          "dates": [
+            "2026-10-21"
+          ]
+        },
+        {
           "insider": "Blackstone Holdings IV L.P.",
           "roles": [
             "10% owner"
@@ -1067,16 +1177,6 @@
           ]
         },
         {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2726226.56,
-          "dates": [
-            "2026-10-21"
-          ]
-        },
-        {
           "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
           "roles": [
             "10% owner"
@@ -1088,36 +1188,6 @@
         },
         {
           "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2726226.56,
-          "dates": [
-            "2026-10-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2726226.56,
-          "dates": [
-            "2026-10-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Holdings IV L.P.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2726226.56,
-          "dates": [
-            "2026-10-21"
-          ]
-        },
-        {
-          "insider": "Blackstone Private Multi-Asset Credit & Income Fund",
           "roles": [
             "10% owner"
           ],
@@ -1273,30 +1343,6 @@
           ]
         },
         {
-          "insider": "Patel Viral",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 2000000.0,
-          "dates": [
-            "2026-08-28"
-          ]
-        },
-        {
-          "insider": "Patel Viral",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 2000000.0,
-          "dates": [
-            "2026-08-28"
-          ]
-        },
-        {
           "insider": "Koman James G.",
           "roles": [
             "director",
@@ -1386,6 +1432,28 @@
           "spend": 794999.95,
           "dates": [
             "2026-10-22"
+          ]
+        },
+        {
+          "insider": "Desai Ravi Rajendra",
+          "roles": [
+            "officer",
+            "President"
+          ],
+          "spend": 685108.15,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Desai Ravi Rajendra",
+          "roles": [
+            "officer",
+            "President"
+          ],
+          "spend": 685108.15,
+          "dates": [
+            "2026-11-20"
           ]
         },
         {
@@ -1561,6 +1629,30 @@
           ]
         },
         {
+          "insider": "Abrahams Riad M",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 148023.36,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Abrahams Riad M",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 148023.36,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
           "insider": "James Christopher J.",
           "roles": [
             "director",
@@ -1682,18 +1774,6 @@
           ]
         },
         {
-          "insider": "Munro Lucy Lu",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Operating Officer"
-          ],
-          "spend": 99996.7,
-          "dates": [
-            "2026-09-18"
-          ]
-        },
-        {
           "insider": "Dreyfuss Avraham",
           "roles": [
             "officer",
@@ -1717,6 +1797,18 @@
           ]
         },
         {
+          "insider": "Munro Lucy Lu",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 99996.7,
+          "dates": [
+            "2026-09-18"
+          ]
+        },
+        {
           "insider": "TEACHERS INSURANCE & ANNUITY ASSOCIATION OF AMERICA",
           "roles": [
             "other"
@@ -1758,6 +1850,26 @@
           "spend": 84530.75,
           "dates": [
             "2026-09-30"
+          ]
+        },
+        {
+          "insider": "BELL JACK W",
+          "roles": [
+            "director"
+          ],
+          "spend": 57035.0,
+          "dates": [
+            "2026-11-23"
+          ]
+        },
+        {
+          "insider": "BELL JACK W",
+          "roles": [
+            "director"
+          ],
+          "spend": 57035.0,
+          "dates": [
+            "2026-11-23"
           ]
         },
         {
@@ -1785,6 +1897,17 @@
           "roles": [
             "officer",
             "Chief Operating Officer"
+          ],
+          "spend": 49999.99,
+          "dates": [
+            "2026-09-01"
+          ]
+        },
+        {
+          "insider": "Uffner Gregory Adam",
+          "roles": [
+            "officer",
+            "Chief Legal Officer"
           ],
           "spend": 49999.99,
           "dates": [
@@ -2299,6 +2422,17 @@
           ]
         },
         {
+          "insider": "Hall Bjorn",
+          "roles": [
+            "officer",
+            "Secretary and CCO"
+          ],
+          "spend": 1000.0,
+          "dates": [
+            "2026-09-08"
+          ]
+        },
+        {
           "insider": "Monte Mark David",
           "roles": [
             "director"
@@ -2339,6 +2473,26 @@
           ]
         },
         {
+          "insider": "Monte Mark David",
+          "roles": [
+            "director"
+          ],
+          "spend": 767.62,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Monte Mark David",
+          "roles": [
+            "director"
+          ],
+          "spend": 767.62,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
           "insider": "Starr Gayle P",
           "roles": [
             "director"
@@ -2363,26 +2517,6 @@
           "roles": [
             "director"
           ],
-          "spend": 622.91,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Monte Mark David",
-          "roles": [
-            "director"
-          ],
-          "spend": 622.91,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Monte Mark David",
-          "roles": [
-            "director"
-          ],
           "spend": 620.59,
           "dates": [
             "2026-10-09"
@@ -2396,6 +2530,26 @@
           "spend": 620.59,
           "dates": [
             "2026-10-09"
+          ]
+        },
+        {
+          "insider": "Booth Richard Whitaker",
+          "roles": [
+            "other"
+          ],
+          "spend": 500.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Booth Richard Whitaker",
+          "roles": [
+            "other"
+          ],
+          "spend": 500.0,
+          "dates": [
+            "2026-11-20"
           ]
         },
         {
@@ -2543,48 +2697,6 @@
           ]
         },
         {
-          "insider": "Staloch Alison",
-          "roles": [
-            "officer",
-            "Treasurer"
-          ],
-          "spend": 500.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Staloch Alison",
-          "roles": [
-            "officer",
-            "Treasurer"
-          ],
-          "spend": 500.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Booth Richard Whitaker",
-          "roles": [
-            "other"
-          ],
-          "spend": 500.0,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Booth Richard Whitaker",
-          "roles": [
-            "other"
-          ],
-          "spend": 500.0,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
           "insider": "Starr Gayle P",
           "roles": [
             "director"
@@ -2602,26 +2714,6 @@
           "spend": 397.38,
           "dates": [
             "2026-09-14"
-          ]
-        },
-        {
-          "insider": "Monte Mark David",
-          "roles": [
-            "director"
-          ],
-          "spend": 377.09,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Monte Mark David",
-          "roles": [
-            "director"
-          ],
-          "spend": 377.09,
-          "dates": [
-            "2026-08-21"
           ]
         },
         {
@@ -2688,6 +2780,26 @@
           "spend": 261.27,
           "dates": [
             "2026-10-09"
+          ]
+        },
+        {
+          "insider": "Monte Mark David",
+          "roles": [
+            "director"
+          ],
+          "spend": 232.38,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Monte Mark David",
+          "roles": [
+            "director"
+          ],
+          "spend": 232.38,
+          "dates": [
+            "2026-11-20"
           ]
         },
         {
@@ -2882,8 +2994,8 @@
       "issuer": "USVC Venture Capital Access Fund",
       "cik": "0001858660",
       "n_insiders": 20,
-      "total_spend": 834470061.46,
-      "weighted_spend": 835361355.78,
+      "total_spend": 828488061.46,
+      "weighted_spend": 829379355.78,
       "window_days": 90,
       "latest_buy": "2026-11-17",
       "buys": [
@@ -3377,26 +3489,6 @@
           "spend": 3999826.05,
           "dates": [
             "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2991000.0,
-          "dates": [
-            "2026-08-24"
-          ]
-        },
-        {
-          "insider": "Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 2991000.0,
-          "dates": [
-            "2026-08-24"
           ]
         },
         {
@@ -4434,11 +4526,11 @@
       "ticker": "SBLK",
       "issuer": "Star Bulk Carriers Corp.",
       "cik": "0001386716",
-      "n_insiders": 8,
-      "total_spend": 13840992.0,
-      "weighted_spend": 19839886.0,
+      "n_insiders": 9,
+      "total_spend": 13892172.0,
+      "weighted_spend": 19916656.0,
       "window_days": 90,
-      "latest_buy": "2026-09-15",
+      "latest_buy": "2026-11-20",
       "buys": [
         {
           "insider": "Pappas Alexandros",
@@ -4605,365 +4697,25 @@
           "dates": [
             "2026-09-15"
           ]
-        }
-      ],
-      "market_cap": null,
-      "cap_unknown": true,
-      "score": 1.0
-    },
-    {
-      "ticker": "DKS",
-      "issuer": "DICK'S SPORTING GOODS, INC.",
-      "cik": "0001089063",
-      "n_insiders": 7,
-      "total_spend": 11177327.0,
-      "weighted_spend": 19265825.98,
-      "window_days": 90,
-      "latest_buy": "2026-09-30",
-      "buys": [
+        },
         {
-          "insider": "Barrenechea Mark J",
+          "insider": "Capralos Spyridon",
           "roles": [
             "director"
           ],
-          "spend": 2222240.0,
+          "spend": 25590.0,
           "dates": [
-            "2026-08-27"
+            "2026-11-20"
           ]
         },
         {
-          "insider": "Barrenechea Mark J",
+          "insider": "Capralos Spyridon",
           "roles": [
             "director"
           ],
-          "spend": 2222240.0,
+          "spend": 25590.0,
           "dates": [
-            "2026-08-27"
-          ]
-        },
-        {
-          "insider": "Gupta Navdeep",
-          "roles": [
-            "officer",
-            "EVP, Chief Financial Officer"
-          ],
-          "spend": 999983.25,
-          "dates": [
-            "2026-09-22"
-          ]
-        },
-        {
-          "insider": "Gupta Navdeep",
-          "roles": [
-            "officer",
-            "EVP, Chief Financial Officer"
-          ],
-          "spend": 999983.25,
-          "dates": [
-            "2026-09-22"
-          ]
-        },
-        {
-          "insider": "COLOMBO WILLIAM J",
-          "roles": [
-            "director"
-          ],
-          "spend": 785500.0,
-          "dates": [
-            "2026-08-26",
-            "2026-08-27"
-          ]
-        },
-        {
-          "insider": "COLOMBO WILLIAM J",
-          "roles": [
-            "director"
-          ],
-          "spend": 785500.0,
-          "dates": [
-            "2026-08-26",
-            "2026-08-27"
-          ]
-        },
-        {
-          "insider": "Eddy Robert W.",
-          "roles": [
-            "director"
-          ],
-          "spend": 514780.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Eddy Robert W.",
-          "roles": [
-            "director"
-          ],
-          "spend": 514780.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Barnes Matthew",
-          "roles": [
-            "officer",
-            "President - Foot Locker Intl"
-          ],
-          "spend": 499868.98,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Barnes Matthew",
-          "roles": [
-            "officer",
-            "President - Foot Locker Intl"
-          ],
-          "spend": 499868.98,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Fitzgerald Larry Jr.",
-          "roles": [
-            "director"
-          ],
-          "spend": 244906.2,
-          "dates": [
-            "2026-09-23"
-          ]
-        },
-        {
-          "insider": "Fitzgerald Larry Jr.",
-          "roles": [
-            "director"
-          ],
-          "spend": 244906.2,
-          "dates": [
-            "2026-09-23"
-          ]
-        },
-        {
-          "insider": "MATHRANI SANDEEP",
-          "roles": [
-            "director"
-          ],
-          "spend": 199782.6,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "MATHRANI SANDEEP",
-          "roles": [
-            "director"
-          ],
-          "spend": 199782.6,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "COLOMBO WILLIAM J",
-          "roles": [
-            "director"
-          ],
-          "spend": 121602.47,
-          "dates": [
-            "2026-09-01"
-          ]
-        },
-        {
-          "insider": "COLOMBO WILLIAM J",
-          "roles": [
-            "director"
-          ],
-          "spend": 121602.47,
-          "dates": [
-            "2026-09-01"
-          ]
-        }
-      ],
-      "market_cap": null,
-      "cap_unknown": true,
-      "score": 1.0
-    },
-    {
-      "ticker": "OBIO",
-      "issuer": "Orchestra BioMed Holdings, Inc.",
-      "cik": "0001814114",
-      "n_insiders": 6,
-      "total_spend": 18577120.0,
-      "weighted_spend": 18875680.0,
-      "window_days": 90,
-      "latest_buy": "2026-11-09",
-      "buys": [
-        {
-          "insider": "RTW INVESTMENTS, LP",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 6000000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "RTW INVESTMENTS, LP",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 6000000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "RTW INVESTMENTS, LP",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 6000000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Fain Eric S",
-          "roles": [
-            "director"
-          ],
-          "spend": 100000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Pacitti David",
-          "roles": [
-            "director"
-          ],
-          "spend": 100000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Fain Eric S",
-          "roles": [
-            "director"
-          ],
-          "spend": 100000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Pacitti David",
-          "roles": [
-            "director"
-          ],
-          "spend": 100000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Hochman David P",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 47900.0,
-          "dates": [
-            "2026-09-03"
-          ]
-        },
-        {
-          "insider": "Hochman David P",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 47900.0,
-          "dates": [
-            "2026-09-03"
-          ]
-        },
-        {
-          "insider": "Hochman David P",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 25000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Hochman David P",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 25000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Sherman Darren",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 10660.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Sherman Darren",
-          "roles": [
-            "director",
-            "officer",
-            "See Remarks"
-          ],
-          "spend": 10660.0,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Taylor Andrew Lawrence",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 5000.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Taylor Andrew Lawrence",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 5000.0,
-          "dates": [
-            "2026-11-09"
+            "2026-11-20"
           ]
         }
       ],
@@ -4976,10 +4728,10 @@
       "issuer": "XBP Global Holdings, Inc.",
       "cik": "0001839530",
       "n_insiders": 6,
-      "total_spend": 17663299.06,
-      "weighted_spend": 18732128.41,
+      "total_spend": 17681465.16,
+      "weighted_spend": 18786626.71,
       "window_days": 90,
-      "latest_buy": "2026-11-18",
+      "latest_buy": "2026-11-24",
       "buys": [
         {
           "insider": "Avenue RP Opportunities Fund, L.P.",
@@ -5225,6 +4977,32 @@
           "spend": 24997.39,
           "dates": [
             "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Jonovic Andrej",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 9083.05,
+          "dates": [
+            "2026-11-23",
+            "2026-11-24"
+          ]
+        },
+        {
+          "insider": "Jonovic Andrej",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 9083.05,
+          "dates": [
+            "2026-11-23",
+            "2026-11-24"
           ]
         }
       ],
@@ -5508,10 +5286,10 @@
       "issuer": "Matador Resources Co",
       "cik": "0001520006",
       "n_insiders": 9,
-      "total_spend": 2375473.9,
-      "weighted_spend": 6123921.35,
+      "total_spend": 2798770.0,
+      "weighted_spend": 7393809.65,
       "window_days": 90,
-      "latest_buy": "2026-11-18",
+      "latest_buy": "2026-11-23",
       "buys": [
         {
           "insider": "Foran Joseph Wm",
@@ -5538,6 +5316,30 @@
           ]
         },
         {
+          "insider": "Foran Joseph Wm",
+          "roles": [
+            "director",
+            "officer",
+            "Chairman and CEO"
+          ],
+          "spend": 143490.0,
+          "dates": [
+            "2026-11-23"
+          ]
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "roles": [
+            "director",
+            "officer",
+            "Chairman and CEO"
+          ],
+          "spend": 143490.0,
+          "dates": [
+            "2026-11-23"
+          ]
+        },
+        {
           "insider": "Calvert Christopher P",
           "roles": [
             "officer",
@@ -5654,6 +5456,30 @@
           ]
         },
         {
+          "insider": "Foran Joseph Wm",
+          "roles": [
+            "director",
+            "officer",
+            "Chairman and CEO"
+          ],
+          "spend": 98400.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Foran Joseph Wm",
+          "roles": [
+            "director",
+            "officer",
+            "Chairman and CEO"
+          ],
+          "spend": 98400.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
           "insider": "Appel Shelley F",
           "roles": [
             "director"
@@ -5739,30 +5565,6 @@
           "spend": 46332.0,
           "dates": [
             "2026-11-05"
-          ]
-        },
-        {
-          "insider": "Foran Joseph Wm",
-          "roles": [
-            "director",
-            "officer",
-            "Chairman and CEO"
-          ],
-          "spend": 30241.95,
-          "dates": [
-            "2026-08-26"
-          ]
-        },
-        {
-          "insider": "Foran Joseph Wm",
-          "roles": [
-            "director",
-            "officer",
-            "Chairman and CEO"
-          ],
-          "spend": 30241.95,
-          "dates": [
-            "2026-08-26"
           ]
         },
         {
@@ -5830,7 +5632,385 @@
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9878
+      "score": 0.9925
+    },
+    {
+      "ticker": "FPS",
+      "issuer": "Forgent Power Solutions, Inc.",
+      "cik": "0002080126",
+      "n_insiders": 6,
+      "total_spend": 3210629.42,
+      "weighted_spend": 6604681.52,
+      "window_days": 90,
+      "latest_buy": "2026-11-20",
+      "buys": [
+        {
+          "insider": "SPIERKEL GREGORY M",
+          "roles": [
+            "director"
+          ],
+          "spend": 462000.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "SPIERKEL GREGORY M",
+          "roles": [
+            "director"
+          ],
+          "spend": 462000.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Niederpruem Gary John",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 334260.97,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Niederpruem Gary John",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 334260.97,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Ard Amy E",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 299996.38,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Ard Amy E",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 299996.38,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Hottinger Tyson",
+          "roles": [
+            "officer",
+            "Chief Legal Officer"
+          ],
+          "spend": 244956.2,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Hottinger Tyson",
+          "roles": [
+            "officer",
+            "Chief Legal Officer"
+          ],
+          "spend": 244956.2,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Bhatia Neel",
+          "roles": [
+            "director"
+          ],
+          "spend": 199121.16,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Bhatia Neel",
+          "roles": [
+            "director"
+          ],
+          "spend": 199121.16,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Lund Inez",
+          "roles": [
+            "officer",
+            "Chief Accounting Officer"
+          ],
+          "spend": 64980.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Lund Inez",
+          "roles": [
+            "officer",
+            "Chief Accounting Officer"
+          ],
+          "spend": 64980.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        }
+      ],
+      "market_cap": null,
+      "cap_unknown": true,
+      "score": 0.9897
+    },
+    {
+      "ticker": "RMIX",
+      "issuer": "Suncrete, Inc.",
+      "cik": "0002094433",
+      "n_insiders": 8,
+      "total_spend": 4095593.94,
+      "weighted_spend": 6495611.37,
+      "window_days": 90,
+      "latest_buy": "2026-11-20",
+      "buys": [
+        {
+          "insider": "Rees-Jones David",
+          "roles": [
+            "director"
+          ],
+          "spend": 731172.5,
+          "dates": [
+            "2026-11-17",
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Rees-Jones David",
+          "roles": [
+            "director"
+          ],
+          "spend": 731172.5,
+          "dates": [
+            "2026-11-17",
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Rees-Jones David",
+          "roles": [
+            "director"
+          ],
+          "spend": 649000.0,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Rees-Jones David",
+          "roles": [
+            "director"
+          ],
+          "spend": 649000.0,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Fleming Ned N III",
+          "roles": [
+            "director",
+            "10% owner"
+          ],
+          "spend": 238000.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Fleming Ned N III",
+          "roles": [
+            "director",
+            "10% owner"
+          ],
+          "spend": 238000.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "HEYER ANDREW R",
+          "roles": [
+            "director"
+          ],
+          "spend": 182800.0,
+          "dates": [
+            "2026-11-18",
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "HEYER ANDREW R",
+          "roles": [
+            "director"
+          ],
+          "spend": 182800.0,
+          "dates": [
+            "2026-11-18",
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Edgar Randall W.",
+          "roles": [
+            "director",
+            "officer",
+            "10% owner",
+            "Chief Executive Officer"
+          ],
+          "spend": 100055.52,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Edgar Randall W.",
+          "roles": [
+            "director",
+            "officer",
+            "10% owner",
+            "Chief Executive Officer"
+          ],
+          "spend": 100055.52,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Matteson Mark R",
+          "roles": [
+            "director"
+          ],
+          "spend": 55100.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Matteson Mark R",
+          "roles": [
+            "director"
+          ],
+          "spend": 55100.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Jones Mark Alan",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50064.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Jones Mark Alan",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50064.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Fleming Ned N III",
+          "roles": [
+            "director",
+            "10% owner"
+          ],
+          "spend": 28750.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Fleming Ned N III",
+          "roles": [
+            "director",
+            "10% owner"
+          ],
+          "spend": 28750.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Johnston Bretton A.",
+          "roles": [
+            "director"
+          ],
+          "spend": 11860.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Johnston Bretton A.",
+          "roles": [
+            "director"
+          ],
+          "spend": 11860.0,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Wentroth Thomas G.",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 994.95,
+          "dates": [
+            "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Wentroth Thomas G.",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 994.95,
+          "dates": [
+            "2026-11-17"
+          ]
+        }
+      ],
+      "market_cap": null,
+      "cap_unknown": true,
+      "score": 0.9893
     },
     {
       "ticker": "BW",
@@ -7826,17 +8006,6 @@
           ]
         },
         {
-          "insider": "Lin Shyue-Shyh",
-          "roles": [
-            "officer",
-            "VP"
-          ],
-          "spend": 3493.16,
-          "dates": [
-            "2026-10-07"
-          ]
-        },
-        {
           "insider": "Lin Chris Horng-Dar",
           "roles": [
             "officer",
@@ -7863,6 +8032,17 @@
           "roles": [
             "officer",
             "VP and CIO"
+          ],
+          "spend": 3493.16,
+          "dates": [
+            "2026-10-07"
+          ]
+        },
+        {
+          "insider": "Lin Shyue-Shyh",
+          "roles": [
+            "officer",
+            "VP"
           ],
           "spend": 3493.16,
           "dates": [
@@ -8469,169 +8649,359 @@
       "score": 0.9796
     },
     {
-      "ticker": "RMIX",
-      "issuer": "Suncrete, Inc.",
-      "cik": "0002094433",
+      "ticker": "DTI",
+      "issuer": "Drilling Tools International Corp",
+      "cik": "0001884516",
       "n_insiders": 7,
-      "total_spend": 2539982.9,
-      "weighted_spend": 3862028.25,
+      "total_spend": 1753857.78,
+      "weighted_spend": 3474573.07,
       "window_days": 90,
-      "latest_buy": "2026-11-19",
+      "latest_buy": "2026-11-20",
       "buys": [
         {
-          "insider": "Rees-Jones David",
+          "insider": "FURST JACK D",
           "roles": [
             "director"
           ],
-          "spend": 731172.5,
-          "dates": [
-            "2026-11-17",
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Rees-Jones David",
-          "roles": [
-            "director"
-          ],
-          "spend": 731172.5,
-          "dates": [
-            "2026-11-17",
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Fleming Ned N III",
-          "roles": [
-            "director",
-            "10% owner"
-          ],
-          "spend": 238000.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Fleming Ned N III",
-          "roles": [
-            "director",
-            "10% owner"
-          ],
-          "spend": 238000.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "HEYER ANDREW R",
-          "roles": [
-            "director"
-          ],
-          "spend": 182800.0,
+          "spend": 165000.0,
           "dates": [
             "2026-11-18",
             "2026-11-19"
           ]
         },
         {
-          "insider": "HEYER ANDREW R",
+          "insider": "FURST JACK D",
           "roles": [
             "director"
           ],
-          "spend": 182800.0,
+          "spend": 165000.0,
           "dates": [
             "2026-11-18",
             "2026-11-19"
           ]
         },
         {
-          "insider": "Matteson Mark R",
+          "insider": "Prejean Robert Wayne",
           "roles": [
-            "director"
+            "director",
+            "officer",
+            "Chief Executive Officer"
           ],
-          "spend": 55100.0,
+          "spend": 164300.0,
           "dates": [
-            "2026-11-17"
+            "2026-11-09"
           ]
         },
         {
-          "insider": "Matteson Mark R",
+          "insider": "Prejean Robert Wayne",
           "roles": [
-            "director"
+            "director",
+            "officer",
+            "Chief Executive Officer"
           ],
-          "spend": 55100.0,
+          "spend": 164300.0,
           "dates": [
-            "2026-11-17"
+            "2026-11-09"
           ]
         },
         {
-          "insider": "Jones Mark Alan",
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 74672.97,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 74672.97,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Neuman Eric C",
+          "roles": [
+            "director"
+          ],
+          "spend": 66335.26,
+          "dates": [
+            "2026-11-12"
+          ]
+        },
+        {
+          "insider": "Neuman Eric C",
+          "roles": [
+            "director"
+          ],
+          "spend": 66335.26,
+          "dates": [
+            "2026-11-12"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 62053.94,
+          "dates": [
+            "2026-11-13"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 62053.94,
+          "dates": [
+            "2026-11-13"
+          ]
+        },
+        {
+          "insider": "Domino Michael Wayne Jr.",
           "roles": [
             "officer",
-            "Chief Operating Officer"
+            "President, DTR Division"
           ],
-          "spend": 50064.0,
+          "spend": 56595.0,
           "dates": [
-            "2026-11-17"
+            "2026-11-18"
           ]
         },
         {
-          "insider": "Jones Mark Alan",
+          "insider": "Domino Michael Wayne Jr.",
           "roles": [
             "officer",
-            "Chief Operating Officer"
+            "President, DTR Division"
           ],
-          "spend": 50064.0,
+          "spend": 56595.0,
           "dates": [
-            "2026-11-17"
+            "2026-11-18"
           ]
         },
         {
-          "insider": "Johnston Bretton A.",
-          "roles": [
-            "director"
-          ],
-          "spend": 11860.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Johnston Bretton A.",
-          "roles": [
-            "director"
-          ],
-          "spend": 11860.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Wentroth Thomas G.",
+          "insider": "Johnson David Richard",
           "roles": [
             "officer",
             "Chief Financial Officer"
           ],
-          "spend": 994.95,
+          "spend": 49981.3,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Johnson David Richard",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 49981.3,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Rodriguez Aldo",
+          "roles": [
+            "officer",
+            "Vice President of Sales"
+          ],
+          "spend": 49965.3,
+          "dates": [
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Rodriguez Aldo",
+          "roles": [
+            "officer",
+            "Vice President of Sales"
+          ],
+          "spend": 49965.3,
+          "dates": [
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Rodriguez Aldo",
+          "roles": [
+            "officer",
+            "Vice President of Sales"
+          ],
+          "spend": 45639.9,
           "dates": [
             "2026-11-17"
           ]
         },
         {
-          "insider": "Wentroth Thomas G.",
+          "insider": "Rodriguez Aldo",
           "roles": [
             "officer",
-            "Chief Financial Officer"
+            "Vice President of Sales"
           ],
-          "spend": 994.95,
+          "spend": 45639.9,
           "dates": [
             "2026-11-17"
+          ]
+        },
+        {
+          "insider": "Domino Michael Wayne Jr.",
+          "roles": [
+            "officer",
+            "President, DTR Division"
+          ],
+          "spend": 45533.6,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Domino Michael Wayne Jr.",
+          "roles": [
+            "officer",
+            "President, DTR Division"
+          ],
+          "spend": 45533.6,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Green Ira Harris Jr",
+          "roles": [
+            "director"
+          ],
+          "spend": 40636.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Green Ira Harris Jr",
+          "roles": [
+            "director"
+          ],
+          "spend": 40636.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 23842.09,
+          "dates": [
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 23842.09,
+          "dates": [
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Prejean Robert Wayne",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 17730.0,
+          "dates": [
+            "2026-11-12"
+          ]
+        },
+        {
+          "insider": "Prejean Robert Wayne",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 17730.0,
+          "dates": [
+            "2026-11-12"
+          ]
+        },
+        {
+          "insider": "Green Ira Harris Jr",
+          "roles": [
+            "director"
+          ],
+          "spend": 7865.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Green Ira Harris Jr",
+          "roles": [
+            "director"
+          ],
+          "spend": 7865.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 3819.28,
+          "dates": [
+            "2026-11-10"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 3819.28,
+          "dates": [
+            "2026-11-10"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 2959.25,
+          "dates": [
+            "2026-11-12"
+          ]
+        },
+        {
+          "insider": "FURST JACK D",
+          "roles": [
+            "director"
+          ],
+          "spend": 2959.25,
+          "dates": [
+            "2026-11-12"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9764
+      "score": 0.9738
     },
     {
       "ticker": "FUL",
@@ -8833,337 +9203,422 @@
       "score": 0.9734
     },
     {
-      "ticker": "DTI",
-      "issuer": "Drilling Tools International Corp",
-      "cik": "0001884516",
+      "ticker": "CTSO",
+      "issuer": "Cytosorbents Corp",
+      "cik": "0001175151",
       "n_insiders": 7,
-      "total_spend": 1662790.58,
-      "weighted_spend": 3292438.67,
+      "total_spend": 1240837.32,
+      "weighted_spend": 3301726.12,
       "window_days": 90,
       "latest_buy": "2026-11-20",
       "buys": [
         {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 165000.0,
-          "dates": [
-            "2026-11-18",
-            "2026-11-19"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 165000.0,
-          "dates": [
-            "2026-11-18",
-            "2026-11-19"
-          ]
-        },
-        {
-          "insider": "Prejean Robert Wayne",
+          "insider": "Chan Phillip P.",
           "roles": [
             "director",
             "officer",
             "Chief Executive Officer"
           ],
-          "spend": 164300.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Prejean Robert Wayne",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 164300.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 74672.97,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 74672.97,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Neuman Eric C",
-          "roles": [
-            "director"
-          ],
-          "spend": 66335.26,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Neuman Eric C",
-          "roles": [
-            "director"
-          ],
-          "spend": 66335.26,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 62053.94,
-          "dates": [
-            "2026-11-13"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 62053.94,
-          "dates": [
-            "2026-11-13"
-          ]
-        },
-        {
-          "insider": "Domino Michael Wayne Jr.",
-          "roles": [
-            "officer",
-            "President, DTR Division"
-          ],
-          "spend": 56595.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Domino Michael Wayne Jr.",
-          "roles": [
-            "officer",
-            "President, DTR Division"
-          ],
-          "spend": 56595.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Johnson David Richard",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 49981.3,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Johnson David Richard",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 49981.3,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Rodriguez Aldo",
-          "roles": [
-            "officer",
-            "Vice President of Sales"
-          ],
-          "spend": 49965.3,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Rodriguez Aldo",
-          "roles": [
-            "officer",
-            "Vice President of Sales"
-          ],
-          "spend": 49965.3,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Rodriguez Aldo",
-          "roles": [
-            "officer",
-            "Vice President of Sales"
-          ],
-          "spend": 45639.9,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Rodriguez Aldo",
-          "roles": [
-            "officer",
-            "Vice President of Sales"
-          ],
-          "spend": 45639.9,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Green Ira Harris Jr",
-          "roles": [
-            "director"
-          ],
-          "spend": 40636.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "Green Ira Harris Jr",
-          "roles": [
-            "director"
-          ],
-          "spend": 40636.0,
-          "dates": [
-            "2026-11-09"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 23842.09,
-          "dates": [
-            "2026-11-11"
-          ]
-        },
-        {
-          "insider": "FURST JACK D",
-          "roles": [
-            "director"
-          ],
-          "spend": 23842.09,
-          "dates": [
-            "2026-11-11"
-          ]
-        },
-        {
-          "insider": "Prejean Robert Wayne",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 17730.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Prejean Robert Wayne",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 17730.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Green Ira Harris Jr",
-          "roles": [
-            "director"
-          ],
-          "spend": 7865.0,
+          "spend": 355000.94,
           "dates": [
             "2026-11-20"
           ]
         },
         {
-          "insider": "Green Ira Harris Jr",
+          "insider": "Chan Phillip P.",
           "roles": [
-            "director"
+            "director",
+            "officer",
+            "Chief Executive Officer"
           ],
-          "spend": 7865.0,
+          "spend": 355000.94,
           "dates": [
             "2026-11-20"
           ]
         },
         {
-          "insider": "FURST JACK D",
+          "insider": "Chan Phillip P.",
           "roles": [
-            "director"
+            "director",
+            "officer",
+            "Chief Executive Officer"
           ],
-          "spend": 3819.28,
+          "spend": 70000.0,
           "dates": [
-            "2026-11-10"
+            "2026-09-04"
           ]
         },
         {
-          "insider": "FURST JACK D",
+          "insider": "Chan Phillip P.",
           "roles": [
-            "director"
+            "director",
+            "officer",
+            "Chief Executive Officer"
           ],
-          "spend": 3819.28,
+          "spend": 70000.0,
           "dates": [
-            "2026-11-10"
+            "2026-09-04"
           ]
         },
         {
-          "insider": "FURST JACK D",
+          "insider": "BATOR MICHAEL G.",
           "roles": [
             "director"
           ],
-          "spend": 2959.25,
+          "spend": 49997.36,
           "dates": [
-            "2026-11-12"
+            "2026-11-20"
           ]
         },
         {
-          "insider": "FURST JACK D",
+          "insider": "BATOR MICHAEL G.",
           "roles": [
             "director"
           ],
-          "spend": 2959.25,
+          "spend": 49997.36,
           "dates": [
-            "2026-11-12"
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "MARIANI PETER J",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 35001.26,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "MARIANI PETER J",
+          "roles": [
+            "officer",
+            "Chief Financial Officer"
+          ],
+          "spend": 35001.26,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Sobel Alan D.",
+          "roles": [
+            "director"
+          ],
+          "spend": 29997.38,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Sobel Alan D.",
+          "roles": [
+            "director"
+          ],
+          "spend": 29997.38,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Chan Phillip P.",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 22644.0,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Chan Phillip P.",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 22644.0,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Sobel Alan D.",
+          "roles": [
+            "director"
+          ],
+          "spend": 15254.0,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Sobel Alan D.",
+          "roles": [
+            "director"
+          ],
+          "spend": 15254.0,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Capponi Vincent",
+          "roles": [
+            "officer",
+            "President and COO"
+          ],
+          "spend": 14996.1,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Capponi Vincent",
+          "roles": [
+            "officer",
+            "President and COO"
+          ],
+          "spend": 14996.1,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Capponi Vincent",
+          "roles": [
+            "officer",
+            "President and COO"
+          ],
+          "spend": 12536.7,
+          "dates": [
+            "2026-09-14"
+          ]
+        },
+        {
+          "insider": "Capponi Vincent",
+          "roles": [
+            "officer",
+            "President and COO"
+          ],
+          "spend": 12536.7,
+          "dates": [
+            "2026-09-14"
+          ]
+        },
+        {
+          "insider": "Jones Edward Raymond",
+          "roles": [
+            "director"
+          ],
+          "spend": 7495.46,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Kim Jiny",
+          "roles": [
+            "director"
+          ],
+          "spend": 7495.46,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Jones Edward Raymond",
+          "roles": [
+            "director"
+          ],
+          "spend": 7495.46,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Kim Jiny",
+          "roles": [
+            "director"
+          ],
+          "spend": 7495.46,
+          "dates": [
+            "2026-11-20"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9724
+      "score": 0.9725
+    },
+    {
+      "ticker": "GNL",
+      "issuer": "Global Net Lease, Inc.",
+      "cik": "0001526113",
+      "n_insiders": 7,
+      "total_spend": 1272562.34,
+      "weighted_spend": 2599922.73,
+      "window_days": 90,
+      "latest_buy": "2026-11-20",
+      "buys": [
+        {
+          "insider": "Weil Edward M Jr.",
+          "roles": [
+            "director",
+            "officer",
+            "CEO, President"
+          ],
+          "spend": 200221.28,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Weil Edward M Jr.",
+          "roles": [
+            "director",
+            "officer",
+            "CEO, President"
+          ],
+          "spend": 200221.28,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Richardson Leon",
+          "roles": [
+            "director"
+          ],
+          "spend": 150238.13,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Richardson Leon",
+          "roles": [
+            "director"
+          ],
+          "spend": 150238.13,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Galloway Jesse Charles",
+          "roles": [
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 96158.4,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Galloway Jesse Charles",
+          "roles": [
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 96158.4,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Kabnick Lisa",
+          "roles": [
+            "director"
+          ],
+          "spend": 60400.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Kabnick Lisa",
+          "roles": [
+            "director"
+          ],
+          "spend": 60400.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Kravel Ori",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50016.3,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Kravel Ori",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50016.3,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Masterson Christopher J.",
+          "roles": [
+            "officer",
+            "CFO, Secretary and Treasurer"
+          ],
+          "spend": 49047.06,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Masterson Christopher J.",
+          "roles": [
+            "officer",
+            "CFO, Secretary and Treasurer"
+          ],
+          "spend": 49047.06,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "PERLA STANLEY R",
+          "roles": [
+            "director"
+          ],
+          "spend": 30200.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "PERLA STANLEY R",
+          "roles": [
+            "director"
+          ],
+          "spend": 30200.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        }
+      ],
+      "market_cap": null,
+      "cap_unknown": true,
+      "score": 0.9666
     },
     {
       "ticker": "DOX",
@@ -9498,6 +9953,207 @@
       "score": 0.9561
     },
     {
+      "ticker": "MPB",
+      "issuer": "MID PENN BANCORP INC",
+      "cik": "0000879635",
+      "n_insiders": 9,
+      "total_spend": 1539783.42,
+      "weighted_spend": 1663894.46,
+      "window_days": 90,
+      "latest_buy": "2026-11-20",
+      "buys": [
+        {
+          "insider": "NORCROSS PHILIP A",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 667244.2,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "NORCROSS PHILIP A",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 667244.2,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Noone John E",
+          "roles": [
+            "director"
+          ],
+          "spend": 68058.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Noone John E",
+          "roles": [
+            "director"
+          ],
+          "spend": 68058.0,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "De Soto Matthew G",
+          "roles": [
+            "director"
+          ],
+          "spend": 10018.2,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "De Soto Matthew G",
+          "roles": [
+            "director"
+          ],
+          "spend": 10018.2,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Evans Albert J.",
+          "roles": [
+            "director"
+          ],
+          "spend": 9982.8,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Evans Albert J.",
+          "roles": [
+            "director"
+          ],
+          "spend": 9982.8,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "RITRIEVI RORY G",
+          "roles": [
+            "director",
+            "officer",
+            "President and CEO"
+          ],
+          "spend": 7154.51,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "RITRIEVI RORY G",
+          "roles": [
+            "director",
+            "officer",
+            "President and CEO"
+          ],
+          "spend": 7154.51,
+          "dates": [
+            "2026-09-15"
+          ]
+        },
+        {
+          "insider": "Brumbaugh Kimberly J",
+          "roles": [
+            "director"
+          ],
+          "spend": 2478.0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Frank Joel L.",
+          "roles": [
+            "director"
+          ],
+          "spend": 2478.0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Frank Joel L.",
+          "roles": [
+            "director"
+          ],
+          "spend": 2478.0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Brumbaugh Kimberly J",
+          "roles": [
+            "director"
+          ],
+          "spend": 2478.0,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "MOWERY THEODORE W",
+          "roles": [
+            "director"
+          ],
+          "spend": 1982.4,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "MOWERY THEODORE W",
+          "roles": [
+            "director"
+          ],
+          "spend": 1982.4,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Abel Robert A",
+          "roles": [
+            "director"
+          ],
+          "spend": 495.6,
+          "dates": [
+            "2026-09-30"
+          ]
+        },
+        {
+          "insider": "Abel Robert A",
+          "roles": [
+            "director"
+          ],
+          "spend": 495.6,
+          "dates": [
+            "2026-09-30"
+          ]
+        }
+      ],
+      "market_cap": null,
+      "cap_unknown": true,
+      "score": 0.9555
+    },
+    {
       "ticker": "LRMR",
       "issuer": "Larimar Therapeutics, Inc.",
       "cik": "0001374690",
@@ -9705,185 +10361,163 @@
       "score": 0.9533
     },
     {
-      "ticker": "MPB",
-      "issuer": "MID PENN BANCORP INC",
-      "cik": "0000879635",
-      "n_insiders": 8,
-      "total_spend": 1403667.42,
-      "weighted_spend": 1459720.46,
+      "ticker": "PAL",
+      "issuer": "Proficient Auto Logistics, Inc",
+      "cik": "0001998768",
+      "n_insiders": 7,
+      "total_spend": 916120.52,
+      "weighted_spend": 1420373.3,
       "window_days": 90,
-      "latest_buy": "2026-11-11",
+      "latest_buy": "2026-11-20",
       "buys": [
         {
-          "insider": "NORCROSS PHILIP A",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 667244.2,
-          "dates": [
-            "2026-11-10",
-            "2026-11-11"
-          ]
-        },
-        {
-          "insider": "NORCROSS PHILIP A",
-          "roles": [
-            "10% owner"
-          ],
-          "spend": 667244.2,
-          "dates": [
-            "2026-11-10",
-            "2026-11-11"
-          ]
-        },
-        {
-          "insider": "De Soto Matthew G",
+          "insider": "Lal Rohit",
           "roles": [
             "director"
           ],
-          "spend": 10018.2,
+          "spend": 179200.0,
           "dates": [
-            "2026-09-30"
+            "2026-11-16"
           ]
         },
         {
-          "insider": "De Soto Matthew G",
+          "insider": "Lal Rohit",
           "roles": [
             "director"
           ],
-          "spend": 10018.2,
+          "spend": 179200.0,
           "dates": [
-            "2026-09-30"
+            "2026-11-16"
           ]
         },
         {
-          "insider": "Evans Albert J.",
+          "insider": "COL DOUGLAS L",
           "roles": [
             "director"
           ],
-          "spend": 9982.8,
+          "spend": 84300.0,
           "dates": [
-            "2026-09-30"
+            "2026-11-18"
           ]
         },
         {
-          "insider": "Evans Albert J.",
+          "insider": "COL DOUGLAS L",
           "roles": [
             "director"
           ],
-          "spend": 9982.8,
+          "spend": 84300.0,
           "dates": [
-            "2026-09-30"
+            "2026-11-18"
           ]
         },
         {
-          "insider": "RITRIEVI RORY G",
+          "insider": "Schraudenbach John",
           "roles": [
-            "director",
+            "director"
+          ],
+          "spend": 78120.0,
+          "dates": [
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Schraudenbach John",
+          "roles": [
+            "director"
+          ],
+          "spend": 78120.0,
+          "dates": [
+            "2026-11-18"
+          ]
+        },
+        {
+          "insider": "Gattoni James B",
+          "roles": [
+            "director"
+          ],
+          "spend": 65000.0,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Gattoni James B",
+          "roles": [
+            "director"
+          ],
+          "spend": 65000.0,
+          "dates": [
+            "2026-11-16"
+          ]
+        },
+        {
+          "insider": "Lux Steven F",
+          "roles": [
+            "director"
+          ],
+          "spend": 24060.0,
+          "dates": [
+            "2026-09-21"
+          ]
+        },
+        {
+          "insider": "Lux Steven F",
+          "roles": [
+            "director"
+          ],
+          "spend": 24060.0,
+          "dates": [
+            "2026-09-21"
+          ]
+        },
+        {
+          "insider": "Wright Bradley J.",
+          "roles": [
             "officer",
-            "President and CEO"
+            "Chief Financial Officer"
           ],
-          "spend": 7154.51,
+          "spend": 18812.26,
           "dates": [
-            "2026-09-15"
+            "2026-11-20"
           ]
         },
         {
-          "insider": "RITRIEVI RORY G",
+          "insider": "Wright Bradley J.",
           "roles": [
-            "director",
             "officer",
-            "President and CEO"
+            "Chief Financial Officer"
           ],
-          "spend": 7154.51,
+          "spend": 18812.26,
           "dates": [
-            "2026-09-15"
+            "2026-11-20"
           ]
         },
         {
-          "insider": "Brumbaugh Kimberly J",
+          "insider": "Rice Amy F.",
           "roles": [
-            "director"
+            "officer",
+            "President and COO"
           ],
-          "spend": 2478.0,
+          "spend": 8568.0,
           "dates": [
-            "2026-09-30"
+            "2026-11-17"
           ]
         },
         {
-          "insider": "Frank Joel L.",
+          "insider": "Rice Amy F.",
           "roles": [
-            "director"
+            "officer",
+            "President and COO"
           ],
-          "spend": 2478.0,
+          "spend": 8568.0,
           "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Frank Joel L.",
-          "roles": [
-            "director"
-          ],
-          "spend": 2478.0,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Brumbaugh Kimberly J",
-          "roles": [
-            "director"
-          ],
-          "spend": 2478.0,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "MOWERY THEODORE W",
-          "roles": [
-            "director"
-          ],
-          "spend": 1982.4,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "MOWERY THEODORE W",
-          "roles": [
-            "director"
-          ],
-          "spend": 1982.4,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Abel Robert A",
-          "roles": [
-            "director"
-          ],
-          "spend": 495.6,
-          "dates": [
-            "2026-09-30"
-          ]
-        },
-        {
-          "insider": "Abel Robert A",
-          "roles": [
-            "director"
-          ],
-          "spend": 495.6,
-          "dates": [
-            "2026-09-30"
+            "2026-11-17"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9522
+      "score": 0.9516
     },
     {
       "ticker": "SPG",
@@ -10121,151 +10755,14 @@
       "score": 0.9509
     },
     {
-      "ticker": "PAL",
-      "issuer": "Proficient Auto Logistics, Inc",
-      "cik": "0001998768",
-      "n_insiders": 6,
-      "total_spend": 878496.0,
-      "weighted_spend": 1326312.0,
-      "window_days": 90,
-      "latest_buy": "2026-11-18",
-      "buys": [
-        {
-          "insider": "Lal Rohit",
-          "roles": [
-            "director"
-          ],
-          "spend": 179200.0,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Lal Rohit",
-          "roles": [
-            "director"
-          ],
-          "spend": 179200.0,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "COL DOUGLAS L",
-          "roles": [
-            "director"
-          ],
-          "spend": 84300.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "COL DOUGLAS L",
-          "roles": [
-            "director"
-          ],
-          "spend": 84300.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Schraudenbach John",
-          "roles": [
-            "director"
-          ],
-          "spend": 78120.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Schraudenbach John",
-          "roles": [
-            "director"
-          ],
-          "spend": 78120.0,
-          "dates": [
-            "2026-11-18"
-          ]
-        },
-        {
-          "insider": "Gattoni James B",
-          "roles": [
-            "director"
-          ],
-          "spend": 65000.0,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Gattoni James B",
-          "roles": [
-            "director"
-          ],
-          "spend": 65000.0,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Lux Steven F",
-          "roles": [
-            "director"
-          ],
-          "spend": 24060.0,
-          "dates": [
-            "2026-09-21"
-          ]
-        },
-        {
-          "insider": "Lux Steven F",
-          "roles": [
-            "director"
-          ],
-          "spend": 24060.0,
-          "dates": [
-            "2026-09-21"
-          ]
-        },
-        {
-          "insider": "Rice Amy F.",
-          "roles": [
-            "officer",
-            "President and COO"
-          ],
-          "spend": 8568.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Rice Amy F.",
-          "roles": [
-            "officer",
-            "President and COO"
-          ],
-          "spend": 8568.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        }
-      ],
-      "market_cap": null,
-      "cap_unknown": true,
-      "score": 0.9499
-    },
-    {
       "ticker": "BBT",
       "issuer": "Beacon Financial Corp",
       "cik": "0001108134",
-      "n_insiders": 7,
-      "total_spend": 560944.66,
-      "weighted_spend": 841416.99,
+      "n_insiders": 8,
+      "total_spend": 661013.06,
+      "weighted_spend": 1041553.79,
       "window_days": 90,
-      "latest_buy": "2026-10-30",
+      "latest_buy": "2026-11-23",
       "buys": [
         {
           "insider": "Hollister Thomas J",
@@ -10305,6 +10802,28 @@
           "spend": 96672.0,
           "dates": [
             "2026-10-28"
+          ]
+        },
+        {
+          "insider": "Pustake Sumant S",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50034.2,
+          "dates": [
+            "2026-11-23"
+          ]
+        },
+        {
+          "insider": "Pustake Sumant S",
+          "roles": [
+            "officer",
+            "Chief Operating Officer"
+          ],
+          "spend": 50034.2,
+          "dates": [
+            "2026-11-23"
           ]
         },
         {
@@ -10410,7 +10929,7 @@
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9386
+      "score": 0.9439
     },
     {
       "ticker": "WIX",
@@ -10755,10 +11274,10 @@
       "issuer": "TECOGEN INC.",
       "cik": "0001537435",
       "n_insiders": 6,
-      "total_spend": 169427.64,
-      "weighted_spend": 286250.46,
+      "total_spend": 202311.1,
+      "weighted_spend": 335575.65,
       "window_days": 90,
-      "latest_buy": "2026-11-20",
+      "latest_buy": "2026-11-25",
       "buys": [
         {
           "insider": "Whiting John Kimball IV",
@@ -10865,6 +11384,46 @@
           ]
         },
         {
+          "insider": "Hatsopoulos John",
+          "roles": [
+            "director"
+          ],
+          "spend": 7976.5,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Hatsopoulos John",
+          "roles": [
+            "director"
+          ],
+          "spend": 7976.5,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "Hatsopoulos John",
+          "roles": [
+            "director"
+          ],
+          "spend": 7242.26,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        {
+          "insider": "Hatsopoulos John",
+          "roles": [
+            "director"
+          ],
+          "spend": 7242.26,
+          "dates": [
+            "2026-11-24"
+          ]
+        },
+        {
           "insider": "Rangesh Abinand",
           "roles": [
             "director",
@@ -10887,216 +11446,41 @@
           "dates": [
             "2026-11-19"
           ]
-        }
-      ],
-      "market_cap": null,
-      "cap_unknown": true,
-      "score": 0.9118
-    },
-    {
-      "ticker": "CBKM",
-      "issuer": "CONSUMERS BANCORP INC /OH/",
-      "cik": "0001006830",
-      "n_insiders": 6,
-      "total_spend": 101074.6,
-      "weighted_spend": 250028.48,
-      "window_days": 90,
-      "latest_buy": "2026-10-28",
-      "buys": [
-        {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 15985.0,
-          "dates": [
-            "2026-10-26"
-          ]
         },
         {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 15985.0,
-          "dates": [
-            "2026-10-26"
-          ]
-        },
-        {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 13192.0,
-          "dates": [
-            "2026-09-14"
-          ]
-        },
-        {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 13192.0,
-          "dates": [
-            "2026-09-14"
-          ]
-        },
-        {
-          "insider": "PADEN FRANK L",
+          "insider": "Hatsopoulos John",
           "roles": [
             "director"
           ],
-          "spend": 6000.87,
+          "spend": 1222.97,
           "dates": [
-            "2026-09-15"
+            "2026-11-25"
           ]
         },
         {
-          "insider": "PADEN FRANK L",
+          "insider": "Hatsopoulos John",
           "roles": [
             "director"
           ],
-          "spend": 6000.87,
+          "spend": 1222.97,
           "dates": [
-            "2026-09-15"
-          ]
-        },
-        {
-          "insider": "Hudak Hillary A",
-          "roles": [
-            "officer",
-            "SVP, Chief People Officer"
-          ],
-          "spend": 3708.34,
-          "dates": [
-            "2026-09-15"
-          ]
-        },
-        {
-          "insider": "Hudak Hillary A",
-          "roles": [
-            "officer",
-            "SVP, Chief People Officer"
-          ],
-          "spend": 3708.34,
-          "dates": [
-            "2026-09-15"
-          ]
-        },
-        {
-          "insider": "Mikes Suzanne N",
-          "roles": [
-            "officer",
-            "EVP, Chief Credit Officer"
-          ],
-          "spend": 3200.0,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "Mikes Suzanne N",
-          "roles": [
-            "officer",
-            "EVP, Chief Credit Officer"
-          ],
-          "spend": 3200.0,
-          "dates": [
-            "2026-08-21"
-          ]
-        },
-        {
-          "insider": "WILLIAMS DEREK G",
-          "roles": [
-            "officer",
-            "SVP, Retail Operations & Sales"
-          ],
-          "spend": 3171.0,
-          "dates": [
-            "2026-10-28"
-          ]
-        },
-        {
-          "insider": "WILLIAMS DEREK G",
-          "roles": [
-            "officer",
-            "SVP, Retail Operations & Sales"
-          ],
-          "spend": 3171.0,
-          "dates": [
-            "2026-10-28"
-          ]
-        },
-        {
-          "insider": "Chuckalovchak Kimberly K",
-          "roles": [
-            "officer",
-            "SVP, Chief Information Officer"
-          ],
-          "spend": 2998.79,
-          "dates": [
-            "2026-09-15"
-          ]
-        },
-        {
-          "insider": "Chuckalovchak Kimberly K",
-          "roles": [
-            "officer",
-            "SVP, Chief Information Officer"
-          ],
-          "spend": 2998.79,
-          "dates": [
-            "2026-09-15"
-          ]
-        },
-        {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 2281.3,
-          "dates": [
-            "2026-09-17"
-          ]
-        },
-        {
-          "insider": "Lober Ralph J II",
-          "roles": [
-            "director",
-            "officer",
-            "CEO & President"
-          ],
-          "spend": 2281.3,
-          "dates": [
-            "2026-09-17"
+            "2026-11-25"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9085
+      "score": 0.9158
     },
     {
       "ticker": "RVSB",
       "issuer": "RIVERVIEW BANCORP INC",
       "cik": "0001041368",
-      "n_insiders": 7,
-      "total_spend": 136488.6,
-      "weighted_spend": 231490.65,
+      "n_insiders": 6,
+      "total_spend": 146008.6,
+      "weighted_spend": 248800.65,
       "window_days": 90,
-      "latest_buy": "2026-10-30",
+      "latest_buy": "2026-11-25",
       "buys": [
         {
           "insider": "Zamanizadeh Kourosh Nasser",
@@ -11203,25 +11587,23 @@
           ]
         },
         {
-          "insider": "Benke Robert",
+          "insider": "Girod Jon Louis",
           "roles": [
-            "officer",
-            "EVP/CCO"
+            "director"
           ],
-          "spend": 5050.0,
+          "spend": 9810.0,
           "dates": [
-            "2026-08-20"
+            "2026-11-25"
           ]
         },
         {
-          "insider": "Benke Robert",
+          "insider": "Girod Jon Louis",
           "roles": [
-            "officer",
-            "EVP/CCO"
+            "director"
           ],
-          "spend": 5050.0,
+          "spend": 9810.0,
           "dates": [
-            "2026-08-20"
+            "2026-11-25"
           ]
         },
         {
@@ -11249,7 +11631,7 @@
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.9065
+      "score": 0.9083
     },
     {
       "ticker": "GME",
@@ -11900,252 +12282,300 @@
       "score": 0.9
     },
     {
-      "ticker": "AMRZ",
-      "issuer": "Amrize Ltd",
-      "cik": "0002035989",
+      "ticker": "CSQR",
+      "issuer": "Csquare, Inc.",
+      "cik": "0002105398",
       "n_insiders": 5,
-      "total_spend": 3363568.7,
-      "weighted_spend": 8999969.55,
+      "total_spend": 18176617.92,
+      "weighted_spend": 19476052.08,
       "window_days": 90,
-      "latest_buy": "2026-09-02",
+      "latest_buy": "2026-11-20",
       "buys": [
         {
-          "insider": "Jenisch Jan Philipp",
+          "insider": "BROOKFIELD Corp /ON/",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 4299980.22,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "BROOKFIELD Corp /ON/",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 4299980.22,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "BROOKFIELD Corp /ON/",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 4299980.22,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "BROOKFIELD Corp /ON/",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 4299980.22,
+          "dates": [
+            "2026-11-20"
+          ]
+        },
+        {
+          "insider": "MULLEE SPENCER EDWARD",
           "roles": [
             "director",
             "officer",
-            "Chairman & CEO"
+            "Chief Executive Officer"
           ],
-          "spend": 1274080.0,
+          "spend": 247028.6,
           "dates": [
-            "2026-09-02"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Jenisch Jan Philipp",
+          "insider": "MULLEE SPENCER EDWARD",
           "roles": [
             "director",
             "officer",
-            "Chairman & CEO"
+            "Chief Executive Officer"
           ],
-          "spend": 1274080.0,
+          "spend": 247028.6,
           "dates": [
-            "2026-09-02"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Sanche Jacques Wolf",
+          "insider": "Kelley Philip M",
           "roles": [
             "director"
           ],
-          "spend": 186833.0,
+          "spend": 172400.0,
           "dates": [
-            "2026-08-26"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Sanche Jacques Wolf",
+          "insider": "Kelley Philip M",
           "roles": [
             "director"
           ],
-          "spend": 186833.0,
+          "spend": 172400.0,
           "dates": [
-            "2026-08-26"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Singleton Denise R",
+          "insider": "Cook Steven R. E.",
           "roles": [
             "officer",
-            "Chief Legal Officer & Corp Sec"
+            "Chief Financial Officer"
           ],
-          "spend": 154402.5,
+          "spend": 34999.92,
           "dates": [
-            "2026-08-25"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Singleton Denise R",
+          "insider": "Cook Steven R. E.",
           "roles": [
             "officer",
-            "Chief Legal Officer & Corp Sec"
+            "Chief Financial Officer"
           ],
-          "spend": 154402.5,
+          "spend": 34999.92,
           "dates": [
-            "2026-08-25"
+            "2026-11-11"
           ]
         },
         {
-          "insider": "Forrest Nollaig",
-          "roles": [
-            "officer",
-            "Chief Mktg & Corp Affairs Off"
-          ],
-          "spend": 66225.0,
-          "dates": [
-            "2026-08-25"
-          ]
-        },
-        {
-          "insider": "Forrest Nollaig",
-          "roles": [
-            "officer",
-            "Chief Mktg & Corp Affairs Off"
-          ],
-          "spend": 66225.0,
-          "dates": [
-            "2026-08-25"
-          ]
-        },
-        {
-          "insider": "Gibson Dwight Audley Konrad",
+          "insider": "PIZZUTO TERRI",
           "roles": [
             "director"
           ],
-          "spend": 243.85,
+          "spend": 33920.0,
           "dates": [
-            "2026-08-27"
+            "2026-11-13"
           ]
         },
         {
-          "insider": "Gibson Dwight Audley Konrad",
+          "insider": "PIZZUTO TERRI",
           "roles": [
             "director"
           ],
-          "spend": 243.85,
+          "spend": 33920.0,
           "dates": [
-            "2026-08-27"
+            "2026-11-13"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.8974
+      "score": 0.9
     },
     {
-      "ticker": "FPS",
-      "issuer": "Forgent Power Solutions, Inc.",
-      "cik": "0002080126",
+      "ticker": "OBIO",
+      "issuer": "Orchestra BioMed Holdings, Inc.",
+      "cik": "0001814114",
       "n_insiders": 5,
-      "total_spend": 2286629.42,
-      "weighted_spend": 5218681.52,
+      "total_spend": 18555800.0,
+      "weighted_spend": 18843700.0,
       "window_days": 90,
-      "latest_buy": "2026-11-17",
+      "latest_buy": "2026-11-09",
       "buys": [
         {
-          "insider": "Niederpruem Gary John",
+          "insider": "RTW INVESTMENTS, LP",
           "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
+            "10% owner"
           ],
-          "spend": 334260.97,
+          "spend": 6000000.0,
           "dates": [
-            "2026-11-16"
+            "2026-11-09"
           ]
         },
         {
-          "insider": "Niederpruem Gary John",
+          "insider": "RTW INVESTMENTS, LP",
           "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
+            "10% owner"
           ],
-          "spend": 334260.97,
+          "spend": 6000000.0,
           "dates": [
-            "2026-11-16"
+            "2026-11-09"
           ]
         },
         {
-          "insider": "Ard Amy E",
+          "insider": "RTW INVESTMENTS, LP",
+          "roles": [
+            "10% owner"
+          ],
+          "spend": 6000000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Fain Eric S",
+          "roles": [
+            "director"
+          ],
+          "spend": 100000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Pacitti David",
+          "roles": [
+            "director"
+          ],
+          "spend": 100000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Fain Eric S",
+          "roles": [
+            "director"
+          ],
+          "spend": 100000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Pacitti David",
+          "roles": [
+            "director"
+          ],
+          "spend": 100000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Hochman David P",
+          "roles": [
+            "director",
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 47900.0,
+          "dates": [
+            "2026-09-03"
+          ]
+        },
+        {
+          "insider": "Hochman David P",
+          "roles": [
+            "director",
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 47900.0,
+          "dates": [
+            "2026-09-03"
+          ]
+        },
+        {
+          "insider": "Hochman David P",
+          "roles": [
+            "director",
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 25000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Hochman David P",
+          "roles": [
+            "director",
+            "officer",
+            "See Remarks"
+          ],
+          "spend": 25000.0,
+          "dates": [
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Taylor Andrew Lawrence",
           "roles": [
             "officer",
             "Chief Financial Officer"
           ],
-          "spend": 299996.38,
+          "spend": 5000.0,
           "dates": [
-            "2026-11-16"
+            "2026-11-09"
           ]
         },
         {
-          "insider": "Ard Amy E",
+          "insider": "Taylor Andrew Lawrence",
           "roles": [
             "officer",
             "Chief Financial Officer"
           ],
-          "spend": 299996.38,
+          "spend": 5000.0,
           "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Hottinger Tyson",
-          "roles": [
-            "officer",
-            "Chief Legal Officer"
-          ],
-          "spend": 244956.2,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Hottinger Tyson",
-          "roles": [
-            "officer",
-            "Chief Legal Officer"
-          ],
-          "spend": 244956.2,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Bhatia Neel",
-          "roles": [
-            "director"
-          ],
-          "spend": 199121.16,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Bhatia Neel",
-          "roles": [
-            "director"
-          ],
-          "spend": 199121.16,
-          "dates": [
-            "2026-11-16"
-          ]
-        },
-        {
-          "insider": "Lund Inez",
-          "roles": [
-            "officer",
-            "Chief Accounting Officer"
-          ],
-          "spend": 64980.0,
-          "dates": [
-            "2026-11-17"
-          ]
-        },
-        {
-          "insider": "Lund Inez",
-          "roles": [
-            "officer",
-            "Chief Accounting Officer"
-          ],
-          "spend": 64980.0,
-          "dates": [
-            "2026-11-17"
+            "2026-11-09"
           ]
         }
       ],
       "market_cap": null,
       "cap_unknown": true,
-      "score": 0.8839
+      "score": 0.9
     },
     {
       "ticker": "LCTX",
@@ -12585,6 +13015,199 @@
       "score": 0.8736
     },
     {
+      "ticker": "ENOV",
+      "issuer": "Enovis CORP",
+      "cik": "0001420800",
+      "n_insiders": 5,
+      "total_spend": 1495269.2,
+      "weighted_spend": 3111751.93,
+      "window_days": 90,
+      "latest_buy": "2026-11-19",
+      "buys": [
+        {
+          "insider": "McDonald Damien",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 249620.25,
+          "dates": [
+            "2026-09-04"
+          ]
+        },
+        {
+          "insider": "McDonald Damien",
+          "roles": [
+            "director",
+            "officer",
+            "Chief Executive Officer"
+          ],
+          "spend": 249620.25,
+          "dates": [
+            "2026-09-04"
+          ]
+        },
+        {
+          "insider": "Engert Oliver",
+          "roles": [
+            "officer",
+            "Chief Administrative Officer"
+          ],
+          "spend": 149970.96,
+          "dates": [
+            "2026-09-02",
+            "2026-09-03"
+          ]
+        },
+        {
+          "insider": "Engert Oliver",
+          "roles": [
+            "officer",
+            "Chief Administrative Officer"
+          ],
+          "spend": 149970.96,
+          "dates": [
+            "2026-09-02",
+            "2026-09-03"
+          ]
+        },
+        {
+          "insider": "Kelly Liam",
+          "roles": [
+            "director"
+          ],
+          "spend": 98707.5,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Kelly Liam",
+          "roles": [
+            "director"
+          ],
+          "spend": 98707.5,
+          "dates": [
+            "2026-11-19"
+          ]
+        },
+        {
+          "insider": "Lalor Angela S",
+          "roles": [
+            "director"
+          ],
+          "spend": 50192.56,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Lalor Angela S",
+          "roles": [
+            "director"
+          ],
+          "spend": 50192.56,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Engert Oliver",
+          "roles": [
+            "officer",
+            "Chief Administrative Officer"
+          ],
+          "spend": 50008.0,
+          "dates": [
+            "2026-09-04"
+          ]
+        },
+        {
+          "insider": "Engert Oliver",
+          "roles": [
+            "officer",
+            "Chief Administrative Officer"
+          ],
+          "spend": 50008.0,
+          "dates": [
+            "2026-09-04"
+          ]
+        },
+        {
+          "insider": "Wienbar Sharon L",
+          "roles": [
+            "director"
+          ],
+          "spend": 49917.37,
+          "dates": [
+            "2026-11-06",
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Wienbar Sharon L",
+          "roles": [
+            "director"
+          ],
+          "spend": 49917.37,
+          "dates": [
+            "2026-11-06",
+            "2026-11-09"
+          ]
+        },
+        {
+          "insider": "Wienbar Sharon L",
+          "roles": [
+            "director"
+          ],
+          "spend": 49831.82,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Wienbar Sharon L",
+          "roles": [
+            "director"
+          ],
+          "spend": 49831.82,
+          "dates": [
+            "2026-11-10",
+            "2026-11-11"
+          ]
+        },
+        {
+          "insider": "Lalor Angela S",
+          "roles": [
+            "director"
+          ],
+          "spend": 49386.14,
+          "dates": [
+            "2026-11-12",
+            "2026-11-13"
+          ]
+        },
+        {
+          "insider": "Lalor Angela S",
+          "roles": [
+            "director"
+          ],
+          "spend": 49386.14,
+          "dates": [
+            "2026-11-12",
+            "2026-11-13"
+          ]
+        }
+      ],
+      "market_cap": null,
+      "cap_unknown": true,
+      "score": 0.871
+    },
+    {
       "ticker": "OFRM",
       "issuer": "Once Upon a Farm, PBC",
       "cik": "0001696556",
@@ -12722,127 +13345,6 @@
       "market_cap": null,
       "cap_unknown": true,
       "score": 0.8644
-    },
-    {
-      "ticker": "FF",
-      "issuer": "FutureFuel Corp.",
-      "cik": "0001337298",
-      "n_insiders": 5,
-      "total_spend": 1183562.8,
-      "weighted_spend": 2244173.4,
-      "window_days": 90,
-      "latest_buy": "2026-11-12",
-      "buys": [
-        {
-          "insider": "KRUSZEWSKI RONALD J",
-          "roles": [
-            "director"
-          ],
-          "spend": 284000.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "KRUSZEWSKI RONALD J",
-          "roles": [
-            "director"
-          ],
-          "spend": 284000.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Polet Roeland",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 136066.4,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Polet Roeland",
-          "roles": [
-            "director",
-            "officer",
-            "Chief Executive Officer"
-          ],
-          "spend": 136066.4,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Bedell Donald C.",
-          "roles": [
-            "director"
-          ],
-          "spend": 113200.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Bedell Donald C.",
-          "roles": [
-            "director"
-          ],
-          "spend": 113200.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "SPARKS ROSE",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 30315.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "SPARKS ROSE",
-          "roles": [
-            "officer",
-            "Chief Financial Officer"
-          ],
-          "spend": 30315.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Butcher Pamela R",
-          "roles": [
-            "director"
-          ],
-          "spend": 28200.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        },
-        {
-          "insider": "Butcher Pamela R",
-          "roles": [
-            "director"
-          ],
-          "spend": 28200.0,
-          "dates": [
-            "2026-11-12"
-          ]
-        }
-      ],
-      "market_cap": null,
-      "cap_unknown": true,
-      "score": 0.8629
     }
   ],
   "_note": "Candidates, not positions. Each still needs >35% analyst upside, a dated catalyst inside 18 months, and sentiment acceleration (IPS 1) plus the valuation gate (IPS 3a) before purchase. Insider filings are conviction confirmation on a one-year thesis, never an entry trigger (IPS 3)."

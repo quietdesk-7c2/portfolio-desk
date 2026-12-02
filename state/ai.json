@@ -405,24 +405,24 @@
   "high_water": 102234.66991265,
   "status": "active",
   "status_note": "",
-  "last_marked": "2026-12-01T09:54:58+00:00",
+  "last_marked": "2026-12-02T16:46:50+00:00",
   "marks": {
     "CEG": {
-      "price": 239.7,
-      "asof": "2026-11-30",
+      "price": 260.36,
+      "asof": "2026-12-02",
       "source": "yfinance",
       "prev": {
-        "price": 238.1,
-        "asof": "2026-11-27"
+        "price": 239.7,
+        "asof": "2026-11-30"
       }
     },
     "TSM": {
-      "price": 365.37,
-      "asof": "2026-11-30",
+      "price": 370.4072,
+      "asof": "2026-12-02",
       "source": "yfinance",
       "prev": {
-        "price": 353.34,
-        "asof": "2026-11-27"
+        "price": 365.37,
+        "asof": "2026-11-30"
       }
     }
   },

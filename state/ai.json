@@ -425,15 +425,15 @@
   "high_water": 102234.66991265,
   "status": "active",
   "status_note": "",
-  "last_marked": "2026-12-08T07:05:29+00:00",
+  "last_marked": "2026-12-09T05:39:53+00:00",
   "marks": {
     "CEG": {
-      "price": 243.23,
-      "asof": "2026-12-07",
+      "price": 240.12,
+      "asof": "2026-12-08",
       "source": "yfinance",
       "prev": {
-        "price": 248.05,
-        "asof": "2026-12-04"
+        "price": 243.23,
+        "asof": "2026-12-07"
       }
     }
   },

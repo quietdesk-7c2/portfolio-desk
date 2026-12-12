@@ -3,20 +3,8 @@
   "name": "AI Trade",
   "inception": "2026-08-14",
   "starting_cash": 100000.0,
-  "cash": 77866.61,
-  "positions": {
-    "CEG": {
-      "ticker": "CEG",
-      "shares": 24.7664,
-      "cost_basis": 7000.01,
-      "avg_cost": 282.6412,
-      "opened": "2026-08-16",
-      "thesis_id": "ceg",
-      "house_money_taken": false,
-      "realized": 0.0,
-      "initial_cost": 7000.01
-    }
-  },
+  "cash": 83459.29,
+  "positions": {},
   "closed": [
     {
       "ticker": "ALAB",
@@ -121,6 +109,19 @@
       "initial_cost": 10000.01,
       "closed": "2026-12-08",
       "close_reason": "STOP-LOSS: TSM at -20.1% vs cost $426.56, breaching the -20% limit for AI Trade. Automatic, not discretionary."
+    },
+    {
+      "ticker": "CEG",
+      "shares": 0.0,
+      "cost_basis": 0.0,
+      "avg_cost": 282.6412,
+      "opened": "2026-08-16",
+      "thesis_id": "ceg",
+      "house_money_taken": false,
+      "realized": -1407.33,
+      "initial_cost": 7000.01,
+      "closed": "2026-12-12",
+      "close_reason": "STOP-LOSS: CEG at -20.1% vs cost $282.64, breaching the -20% limit for AI Trade. Automatic, not discretionary."
     }
   ],
   "trades": [
@@ -420,22 +421,30 @@
         "STOP"
       ],
       "price_source": "yfinance"
+    },
+    {
+      "id": "ai-0018",
+      "ts": "2026-12-12T11:01:34+00:00",
+      "date": "2026-12-12",
+      "portfolio": "ai",
+      "action": "SELL",
+      "ticker": "CEG",
+      "shares": 24.7664,
+      "price": 225.817,
+      "value": 5592.68,
+      "reason": "STOP-LOSS: CEG at -20.1% vs cost $282.64, breaching the -20% limit for AI Trade. Automatic, not discretionary.",
+      "thesis_id": "",
+      "tags": [
+        "AUTO",
+        "STOP"
+      ],
+      "price_source": "yfinance"
     }
   ],
   "high_water": 102234.66991265,
   "status": "active",
   "status_note": "",
-  "last_marked": "2026-12-11T10:53:56+00:00",
-  "marks": {
-    "CEG": {
-      "price": 233.16,
-      "asof": "2026-12-10",
-      "source": "yfinance",
-      "prev": {
-        "price": 242.32,
-        "asof": "2026-12-09"
-      }
-    }
-  },
+  "last_marked": "2026-12-12T11:01:34+00:00",
+  "marks": {},
   "warned_15": true
 }

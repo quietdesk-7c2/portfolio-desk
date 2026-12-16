@@ -180,12 +180,12 @@
   "high_water": 102884.794776,
   "status": "active",
   "status_note": "",
-  "last_marked": "2026-12-15T15:23:26+00:00",
+  "last_marked": "2026-12-16T09:37:45+00:00",
   "marks": {
     "META": {
       "price": 669.1,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 687.34,
         "asof": "2026-12-11"
@@ -194,7 +194,7 @@
     "UNH": {
       "price": 339.71,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 341.69,
         "asof": "2026-12-11"
@@ -203,7 +203,7 @@
     "XLV": {
       "price": 177.175,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 179.46,
         "asof": "2026-12-11"
@@ -212,7 +212,7 @@
     "GOOGL": {
       "price": 266.915,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 268.85,
         "asof": "2026-12-11"
@@ -221,7 +221,7 @@
     "MSFT": {
       "price": 431.285,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 439.91,
         "asof": "2026-12-11"
@@ -230,7 +230,7 @@
     "AMZN": {
       "price": 255.7,
       "asof": "2026-12-15",
-      "source": "yfinance",
+      "source": "yfinance-STALE",
       "prev": {
         "price": 252.39,
         "asof": "2026-12-11"

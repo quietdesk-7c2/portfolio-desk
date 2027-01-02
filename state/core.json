@@ -180,60 +180,60 @@
   "high_water": 102884.794776,
   "status": "active",
   "status_note": "",
-  "last_marked": "2027-01-01T01:54:01+00:00",
+  "last_marked": "2027-01-02T01:58:05+00:00",
   "marks": {
     "META": {
-      "price": 729.11,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 703.13,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 736.89,
-        "asof": "2026-12-24"
+        "price": 729.11,
+        "asof": "2026-12-28"
       }
     },
     "UNH": {
-      "price": 355.21,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 350.1,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 350.35,
-        "asof": "2026-12-24"
+        "price": 355.21,
+        "asof": "2026-12-28"
       }
     },
     "XLV": {
-      "price": 181.35,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 179.66,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 181.48,
-        "asof": "2026-12-24"
+        "price": 181.35,
+        "asof": "2026-12-28"
       }
     },
     "GOOGL": {
-      "price": 290.16,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 281.25,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 292.91,
-        "asof": "2026-12-24"
+        "price": 290.16,
+        "asof": "2026-12-28"
       }
     },
     "MSFT": {
-      "price": 463.73,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 457.31,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 466.63,
-        "asof": "2026-12-24"
+        "price": 463.73,
+        "asof": "2026-12-28"
       }
     },
     "AMZN": {
-      "price": 274.04,
-      "asof": "2026-12-28",
-      "source": "yfinance-STALE",
+      "price": 270.02,
+      "asof": "2026-12-31",
+      "source": "yfinance",
       "prev": {
-        "price": 274.21,
-        "asof": "2026-12-24"
+        "price": 274.04,
+        "asof": "2026-12-28"
       }
     }
   }
